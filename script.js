@@ -11,7 +11,7 @@ menu.addEventListener('click', () => {
 });
 
 nav.addEventListener('click', (event) => {
-  if (event.target.closest('a')) setMenuOpen(false);
+  if (event.target.closest('a, button')) setMenuOpen(false);
 });
 
 document.querySelector('.site-header').addEventListener('keydown', (event) => {
